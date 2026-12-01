@@ -1,0 +1,5 @@
+include examples/analysis.ipynb
+include examples/data/synthetic_views.csv
+include docs/overview.png
+prune private_data
+global-exclude *.pkl *.pickle *.npy *.npz *.zip
